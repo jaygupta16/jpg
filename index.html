@@ -1,0 +1,940 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JPG Physiotherapy | Professional Physiotherapy & Rehabilitation</title>
+
+  <!-- Meta description for SEO best practices -->
+  <meta name="description" content="JPG Physiotherapy offers expert physiotherapy, back pain treatment, sports rehabilitation, and real-time cloud appointment booking." />
+
+  <!-- Google Fonts: Inter for clean, modern readability -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- External Stylesheet link -->
+  <link rel="stylesheet" href="style.css" />
+ 
+</head>
+<body>
+
+ 
+  <!-- ========================================================
+       1. HEADER & NAVIGATION BAR
+       Semantic <header> holds the brand logo, nav links & CTA
+       ======================================================== -->
+  <header class="site-header" id="header">
+    <div class="container nav-container">
+      
+      <!-- Clinic Logo & Brand Name -->
+      <a href="#home" class="logo" aria-label="JPG Physiotherapy Clinic Home">
+        <span class="logo-icon" aria-hidden="true">
+          <!-- Medical Cross / Wellness SVG Icon -->
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2v20M2 12h20"></path>
+          </svg>
+        </span>
+        <span class="logo-text">JPG 
+          <br> <span>Physiotherapy</span></span>
+      </a>
+
+      <!-- Mobile Hamburger Toggle Button -->
+      <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+
+      <!-- Navigation Links -->
+      <nav class="nav-menu" id="nav-menu" aria-label="Main Navigation">
+        <ul class="nav-list">
+          <li class="nav-item"><a href="#home" class="nav-link active">Home</a></li>
+          <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+          <li class="nav-item"><a href="#services" class="nav-link">Services</a></li>
+          <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+
+        <!-- User Authentication & Role Action Area (Updated dynamically by script.js) -->
+        <div class="nav-user-area" id="nav-user-area">
+          <button class="btn btn-outline nav-auth-btn" id="open-auth-modal-btn">
+            Sign In / Register
+          </button>
+        </div>
+
+        <!-- Dedicated Portals Access Links -->
+      
+          <a href="doctor-dashboard.html" class="btn btn-doctor-portal" title="Open Doctor Clinical Dashboard">
+            🩺 Doctor Portal
+          </a>
+          <a href="admin-dashboard.html" class="btn-portal-pill btn-portal-admin" title="Admin & Doctor Verification Console">
+            🛡️ Admin
+          </a>
+        </div>
+
+        <!-- Header CTA Button -->
+        <a href="#appointment" class="btn btn-primary nav-cta">Book Appointment</a>
+      </nav>
+
+    </div>
+  </header>
+
+  <main>
+    <!-- ========================================================
+         2. HERO SECTION
+         High impact introductory area with clear value proposition
+         ======================================================== -->
+    <section class="hero-section" id="home">
+      <div class="container hero-container">
+        
+        <!-- Hero Text Content -->
+        <div class="hero-content">
+          <span class="badge">Trusted Healthcare Specialists</span>
+          <h1 class="hero-title">
+            Restore Your Mobility. <br />
+            <span>Live Pain-Free.</span>
+          </h1>
+          <p class="hero-description">
+            Welcome to JPG Physiotherapy. We combine evidence-based physiotherapy, 
+            personalized exercise programs, and hands-on care to help you recover 
+            from injury and return to the active life you love.
+          </p>
+          
+          <div class="hero-actions">
+            <a href="#appointment" class="btn btn-primary btn-lg">Book Appointment</a>
+            <a href="#services" class="btn btn-outline btn-lg">Explore Services</a>
+          </div>
+
+          <!-- Quick Trust Badges -->
+          <div class="hero-stats">
+            <div class="stat-item">
+              <span class="stat-number">12+</span>
+              <span class="stat-label">Years of Experience</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <span class="stat-number">5,000+</span>
+              <span class="stat-label">Patients Treated</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <span class="stat-number">98%</span>
+              <span class="stat-label">Recovery Rate</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Visual / Image -->
+        <div class="hero-media">
+          <div class="image-wrapper">
+            <img 
+              src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=900&q=80" 
+              alt="Physiotherapist assisting a patient with rehabilitative exercises"
+              class="hero-img" 
+              loading="eager"
+            />
+            
+            <!-- Floating Highlight Card for visual depth -->
+            <div class="floating-badge">
+              <div class="floating-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                  <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                </svg>
+              </div>
+              <div>
+                <strong>Certified Doctors</strong>
+                <p>Licensed & Certified Experts</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ========================================================
+         3. ABOUT SECTION
+         Introduction, Doctor Profile, Qualifications (Sample Info)
+         ======================================================== -->
+    <section class="section about-section" id="about">
+      <div class="container">
+        
+        <div class="section-header text-center">
+          <span class="section-tag">About Our Clinic</span>
+          <h2 class="section-title">Dedicated to Your Physical Wellbeing</h2>
+          <p class="section-subtitle">
+            At JPG Physiotherapy, we prioritize root-cause diagnosis over temporary fixes. 
+            Every patient receives an individual rehabilitation roadmap.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          
+          <!-- Doctor Profile Card (Sample Information) -->
+          <article class="doctor-card">
+            <div class="doctor-image-container">
+              <img 
+                src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=700&q=80" 
+                alt="Portrait of Dr. Sarah Mitchell - Lead Physiotherapist" 
+                class="doctor-img"
+              />
+              <span class="doctor-tag">Head of Clinical Practice</span>
+            </div>
+
+            <div class="doctor-info">
+              <h3 class="doctor-name">Dr. Sarah Mitchell, PT, DPT</h3>
+              <p class="doctor-role">Senior Physiotherapist & Clinical Director</p>
+              
+              <div class="qualifications-box">
+                <h4 class="qualifications-title">Credentials & Experience (Sample Information):</h4>
+                <ul class="qualifications-list">
+                  <li><strong>Education:</strong> Doctor of Physical Therapy (DPT), State Medical University</li>
+                  <li><strong>Experience:</strong> 12+ years treating orthopedic & athletic conditions</li>
+                  <li><strong>Certifications:</strong> Certified Orthopedic Manual Therapist (COMT), Sports Rehabilitation Specialist</li>
+                  <li><strong>Affiliations:</strong> National Physical Therapy Association Member</li>
+                </ul>
+              </div>
+
+              <p class="doctor-quote">
+                &ldquo;Our philosophy is simple: listen to the patient, treat the whole body, and empower each individual with long-term movement habits.&rdquo;
+              </p>
+            </div>
+          </article>
+
+          <!-- Clinic Highlights / Value Pillars -->
+          <div class="about-features">
+            <div class="feature-card">
+              <div class="feature-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"></path>
+                </svg>
+              </div>
+              <div class="feature-text">
+                <h4>Patient-First Methodology</h4>
+                <p>One-on-one sessions tailored directly to your physical condition, daily routine, and personal goals.</p>
+              </div>
+            </div>
+
+            <div class="feature-card">
+              <div class="feature-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                  <polyline points="14 2 14 8 20 8"></polyline>
+                  <line x1="16" y1="13" x2="8" y2="13"></line>
+                  <line x1="16" y1="17" x2="8" y2="17"></line>
+                </svg>
+              </div>
+              <div class="feature-text">
+                <h4>Evidence-Based Treatment</h4>
+                <p>We apply scientifically proven recovery protocols combining manual therapy and targeted biomechanical training.</p>
+              </div>
+            </div>
+
+            <div class="feature-card">
+              <div class="feature-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                  <line x1="16" y1="2" x2="16" y2="6"></line>
+                  <line x1="8" y1="2" x2="8" y2="6"></line>
+                  <line x1="3" y1="10" x2="21" y2="10"></line>
+                </svg>
+              </div>
+              <div class="feature-text">
+                <h4>Flexible Appointment Slots</h4>
+                <p>Early morning and evening appointments designed to fit smoothly around your work and family schedule.</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ========================================================
+         4. SERVICES SECTION
+         5 Core Physiotherapy Treatments with Action Buttons
+         ======================================================== -->
+    <section class="section services-section" id="services">
+      <div class="container">
+        
+        <div class="section-header text-center">
+          <span class="section-tag">Specialized Treatments</span>
+          <h2 class="section-title">Our Clinical Services</h2>
+          <p class="section-subtitle">
+            Targeted therapeutic care designed to alleviate discomfort, restore joint function, and build strength.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          
+          <!-- Service 1: Back Pain Treatment -->
+          <article class="service-card">
+            <div class="service-icon">
+              <!-- Spine / Back representation SVG -->
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 2v20M8 5h8M7 9h10M6 13h12M7 17h10M8 21h8"></path>
+              </svg>
+            </div>
+            <h3 class="service-title">Back Pain Treatment</h3>
+            <p class="service-desc">
+              Comprehensive relief programs for lower back strain, sciatica, herniated discs, and posture-induced chronic tension.
+            </p>
+            <ul class="service-features">
+              <li>Spinal mobilization & decompression</li>
+              <li>Core muscle stabilizing exercises</li>
+              <li>Ergonomic posture guidance</li>
+            </ul>
+            <div class="fee-badge-inr">₹600 / Session (Cash at Clinic)</div>
+            <button class="btn btn-subtle select-service-btn" data-service="Back Pain Treatment">
+              Choose Service &rarr;
+            </button>
+          </article>
+
+          <!-- Service 2: Sports Injury Rehabilitation -->
+          <article class="service-card">
+            <div class="service-icon">
+              <!-- Activity / Runner SVG -->
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="5" r="2"></circle>
+                <path d="M7 11l3-2 3 2 4 4"></path>
+                <path d="M10 16l2 5 4-1"></path>
+                <path d="M6 19l4-3"></path>
+              </svg>
+            </div>
+            <h3 class="service-title">Sports Injury Rehabilitation</h3>
+            <p class="service-desc">
+              Speedy, safe return-to-play programs for sprains, tears, tendonitis, and joint dysfunctions tailored for athletes of all levels.
+            </p>
+            <ul class="service-features">
+              <li>Ligament & tendon recovery</li>
+              <li>Sport-specific agility drills</li>
+              <li>Injury prevention conditioning</li>
+            </ul>
+            <div class="fee-badge-inr">₹800 / Session (Cash at Clinic)</div>
+            <button class="btn btn-subtle select-service-btn" data-service="Sports Injury Rehabilitation">
+              Choose Service &rarr;
+            </button>
+          </article>
+
+          <!-- Service 3: Neck Pain Treatment -->
+          <article class="service-card">
+            <div class="service-icon">
+              <!-- Neck / Head support SVG -->
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="7" r="4"></circle>
+                <path d="M5.5 21a6.5 6.5 0 0 1 13 0"></path>
+                <path d="M9 13v3h6v-3"></path>
+              </svg>
+            </div>
+            <h3 class="service-title">Neck Pain Treatment</h3>
+            <p class="service-desc">
+              Targeted therapy for "tech neck", cervical strain, whiplash, and tension headaches caused by joint stiffness.
+            </p>
+            <ul class="service-features">
+              <li>Gentle cervical spine mobilization</li>
+              <li>Deep neck flexor strengthening</li>
+              <li>Desk ergonomics assessment</li>
+            </ul>
+            <div class="fee-badge-inr">₹550 / Session (Cash at Clinic)</div>
+            <button class="btn btn-subtle select-service-btn" data-service="Neck Pain Treatment">
+              Choose Service &rarr;
+            </button>
+          </article>
+
+          <!-- Service 4: Post-Surgery Rehabilitation -->
+          <article class="service-card">
+            <div class="service-icon">
+              <!-- Cross / Clinical care SVG -->
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+                <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+              </svg>
+            </div>
+            <h3 class="service-title">Post-Surgery Rehabilitation</h3>
+            <p class="service-desc">
+              Structured step-by-step recovery following joint replacements (knee, hip, shoulder), ligament repairs, and spinal surgeries.
+            </p>
+            <ul class="service-features">
+              <li>Swelling & pain control protocols</li>
+              <li>Safe range-of-motion recovery</li>
+              <li>Progressive functional strength</li>
+            </ul>
+            <div class="fee-badge-inr">₹750 / Session (Cash at Clinic)</div>
+            <button class="btn btn-subtle select-service-btn" data-service="Post-Surgery Rehabilitation">
+              Choose Service &rarr;
+            </button>
+          </article>
+
+          <!-- Service 5: Exercise Therapy -->
+          <article class="service-card">
+            <div class="service-icon">
+              <!-- Fitness / Dumbbell SVG -->
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="m6.5 6.5 11 11"></path>
+                <path d="m21 21-1-1a2 2 0 0 0-2.83 0l-1.17 1.17a2 2 0 0 1-2.83 0L3.17 11.17a2 2 0 0 1 0-2.83L4.34 7.17a2 2 0 0 0 0-2.83L3.34 3.34"></path>
+                <path d="m20.66 3.34-1 1a2 2 0 0 0 0 2.83l1.17 1.17a2 2 0 0 1 0 2.83L10.83 21.17a2 2 0 0 1-2.83 0L6.83 20"></path>
+              </svg>
+            </div>
+            <h3 class="service-title">Exercise Therapy</h3>
+            <p class="service-desc">
+              Custom therapeutic exercise regimens designed to rebuild stability, balance, muscular endurance, and prevent recurring injuries.
+            </p>
+            <ul class="service-features">
+              <li>Kinematic movement assessment</li>
+              <li>Home exercise plans with digital guides</li>
+              <li>Balance & proprioception training</li>
+            </ul>
+            <div class="fee-badge-inr">₹500 / Session (Cash at Clinic)</div>
+            <button class="btn btn-subtle select-service-btn" data-service="Exercise Therapy">
+              Choose Service &rarr;
+            </button>
+          </article>
+
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ========================================================
+         5. APPOINTMENT BOOKING SECTION
+         Accessible Form with validation & user-friendly feedback
+         ======================================================== -->
+    <section class="section appointment-section" id="appointment">
+      <div class="container">
+        
+        <div class="appointment-card">
+          
+          <div class="appointment-header text-center">
+            <span class="section-tag">Direct Scheduling</span>
+            <h2 class="section-title">Book Your Appointment</h2>
+            <p class="section-subtitle">
+              Schedule your consultation online. Our cloud system connects directly to your doctor's schedule in real time.
+            </p>
+          </div>
+
+          <!-- Financial Policy Notice: Strictly Cash on Clinic -->
+          <div style="background: #eff6ff; border: 1px solid #bfdbfe; border-radius: var(--radius-md); padding: 0.85rem 1.15rem; margin-bottom: 1.5rem; display: flex; align-items: center; gap: 0.75rem;">
+            <span style="font-size: 1.35rem;">💵</span>
+            <div style="font-size: 0.84rem; color: #1e40af;">
+              <strong>Clinic Payment Policy: Strictly Cash on Clinic (₹ INR)</strong><br />
+              All consultation fees are in Indian Rupees (₹) and settled in person upon arrival at the clinic. No online payment gateways or card transactions are required online.
+            </div>
+          </div>
+
+          <!-- User session prompt in booking card -->
+          <div id="booking-auth-banner" class="booking-auth-banner" style="display: none;">
+            <p><strong>Logged in as:</strong> <span id="booking-logged-user-name">User</span> (<span id="booking-logged-user-email">email@example.com</span>)</p>
+          </div>
+
+          <!-- The Booking Form -->
+          <form id="appointment-form" class="appointment-form" novalidate>
+            
+            <div class="form-grid">
+              
+              <!-- 1. Doctor Selection (Dynamically connected to Firebase verified doctors) -->
+              <div class="form-group full-width">
+                <label for="doctor-select" class="form-label">
+                  Select Physiotherapist <span class="required" aria-hidden="true">*</span>
+                </label>
+                <select id="doctor-select" name="doctorSelect" class="form-control" required aria-describedby="doctor-error">
+                  <option value="" disabled selected>Loading active doctors...</option>
+                  <option value="dr-sarah-mitchell" data-id="dr-sarah-mitchell" selected>Dr. Sarah Mitchell, PT, DPT (Senior Physiotherapist & Clinical Director)</option>
+                </select>
+                <span class="error-message" id="doctor-error" aria-live="polite"></span>
+              </div>
+
+              <!-- 2. Patient Name Field -->
+              <div class="form-group">
+                <label for="patient-name" class="form-label">
+                  Patient Full Name <span class="required" aria-hidden="true">*</span>
+                </label>
+                <input 
+                  type="text" 
+                  id="patient-name" 
+                  name="patientName"
+                  class="form-control" 
+                  placeholder="e.g. John Anderson" 
+                  required 
+                  aria-describedby="name-error"
+                />
+                <span class="error-message" id="name-error" aria-live="polite"></span>
+              </div>
+
+              <!-- 3. Phone Number Field -->
+              <div class="form-group">
+                <label for="patient-phone" class="form-label">
+                  Phone Number <span class="required" aria-hidden="true">*</span>
+                </label>
+                <input 
+                  type="tel" 
+                  id="patient-phone" 
+                  name="patientPhone"
+                  class="form-control" 
+                  placeholder="e.g. (555) 000-1234" 
+                  required 
+                  aria-describedby="phone-error"
+                />
+                <span class="error-message" id="phone-error" aria-live="polite"></span>
+              </div>
+
+              <!-- 4. Service Selection Dropdown -->
+              <div class="form-group">
+                <label for="service-select" class="form-label">
+                  Select Service <span class="required" aria-hidden="true">*</span>
+                </label>
+                <select id="service-select" name="serviceSelect" class="form-control" required aria-describedby="service-error">
+                  <option value="" disabled selected>Choose a specialized service...</option>
+                  <option value="Back Pain Treatment">Back Pain Treatment</option>
+                  <option value="Sports Injury Rehabilitation">Sports Injury Rehabilitation</option>
+                  <option value="Neck Pain Treatment">Neck Pain Treatment</option>
+                  <option value="Post-Surgery Rehabilitation">Post-Surgery Rehabilitation</option>
+                  <option value="Exercise Therapy">Exercise Therapy</option>
+                </select>
+                <span class="error-message" id="service-error" aria-live="polite"></span>
+              </div>
+
+              <!-- 5. Preferred Date -->
+              <div class="form-group">
+                <label for="preferred-date" class="form-label">
+                  Preferred Date <span class="required" aria-hidden="true">*</span>
+                </label>
+                <input 
+                  type="date" 
+                  id="preferred-date" 
+                  name="preferredDate"
+                  class="form-control" 
+                  required 
+                  aria-describedby="date-error"
+                />
+                <span class="error-message" id="date-error" aria-live="polite"></span>
+              </div>
+
+              <!-- 6. Preferred Time Slot -->
+              <div class="form-group full-width">
+                <label for="preferred-time" class="form-label">
+                  Preferred Time Slot <span class="required" aria-hidden="true">*</span>
+                </label>
+                <select id="preferred-time" name="preferredTime" class="form-control" required aria-describedby="time-error">
+                  <option value="" disabled selected>Choose convenient time slot...</option>
+                  <option value="08:30:00">08:30 AM - 09:00 AM</option>
+                  <option value="09:30:00">09:30 AM - 10:00 AM</option>
+                  <option value="10:30:00">10:30 AM - 11:00 AM</option>
+                  <option value="11:30:00">11:30 AM - 12:00 PM</option>
+                  <option value="14:00:00">02:00 PM - 02:30 PM</option>
+                  <option value="15:00:00">03:00 PM - 03:30 PM</option>
+                  <option value="16:00:00">04:00 PM - 04:30 PM</option>
+                </select>
+                <span class="error-message" id="time-error" aria-live="polite"></span>
+              </div>
+
+              <!-- 7. Optional Notes -->
+              <div class="form-group full-width">
+                <label for="patient-notes" class="form-label">
+                  Additional Notes (Symptoms, history, or doctor preferences)
+                </label>
+                <textarea 
+                  id="patient-notes" 
+                  name="patientNotes" 
+                  class="form-control" 
+                  rows="2" 
+                  placeholder="Describe your current pain, duration, or any surgical history..."
+                ></textarea>
+              </div>
+
+            </div>
+
+            <!-- Submit Button -->
+            <div class="form-submit-container">
+              <button type="submit" id="submit-btn" class="btn btn-primary btn-lg btn-block">
+                <span>Confirm & Request Appointment</span>
+              </button>
+              <p class="form-disclaimer">
+                <small>* Appointments sync directly with the doctor's portal in real time.</small>
+              </p>
+            </div>
+
+          </form>
+
+          <!-- Success Alert Message (Shown dynamically via script.js upon valid form submission) -->
+          <div id="booking-success" class="booking-success-box" style="display: none;" role="region" aria-live="polite">
+            <div class="success-icon">
+              <svg width="42" height="42" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                <polyline points="22 4 12 14.01 9 11.01"></polyline>
+              </svg>
+            </div>
+            <h3 class="success-title">Appointment Request Submitted!</h3>
+            <p class="success-message">
+              Thank you, <strong id="summary-name">Patient</strong>. Your booking request for 
+              <strong id="summary-service">Service</strong> on <strong id="summary-date">Date</strong> 
+              at <strong id="summary-time">Time</strong> has been sent to the doctor.
+            </p>
+
+            <div class="success-live-indicator">
+              <span class="pulse-dot"></span>
+              <span>Status: <strong id="summary-status" class="status-badge status-pending">Pending Doctor Confirmation</strong></span>
+            </div>
+
+            <div class="success-sample-notice" id="success-db-notice">
+              <strong>Real-Time Sync Active:</strong> When your doctor reviews this appointment on their portal, your screen will update automatically.
+            </div>
+
+            <div class="success-actions">
+              <button type="button" id="view-my-bookings-btn" class="btn btn-primary">
+                View in My Bookings
+              </button>
+              <button type="button" id="reset-booking-btn" class="btn btn-outline">
+                Book Another Appointment
+              </button>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ========================================================
+         6. CONTACT SECTION
+         Clinic Address, Phone, Working Hours & Location Info
+         ======================================================== -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        
+        <div class="section-header text-center">
+          <span class="section-tag">Get in Touch</span>
+          <h2 class="section-title">Visit or Contact Us</h2>
+          <p class="section-subtitle">
+            Have questions before your visit? Our clinic staff is ready to help you plan your care.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          
+          <!-- Contact Card 1: Address -->
+          <div class="contact-card">
+            <div class="contact-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+            </div>
+            <h3>Clinic Address</h3>
+            <p class="contact-highlight">JPG Physiotherapy Clinic</p>
+            <p class="contact-text">
+              Kundla City, Shop No. 1, behind Agrasen Bhavan, in front of Arham Gift Gallery, Ambikapur, Chhattisgarh 497001
+            </p>
+            <span class="contact-subtext">Free patient parking available in rear lot</span>
+            <div style="margin-top: 0.75rem;">
+              <a href="https://www.google.com/maps/place/JPG+Physiotherapy,+Rehabilitation+and+Wellness+center/@23.1138167,83.1966106,17z/data=!3m1!4b1!4m6!3m5!1s0x3989a32a2db8c371:0xe8cdb13da6bc7dec!8m2!3d23.1138167!4d83.1991855!16s%2Fg%2F11w965zyms?entry=ttu&g_ep=EgoyMDI2MTEwMy4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer" class="btn btn-subtle" style="font-size: 0.8rem; padding: 0.35rem 0.75rem;">
+                📍 View Location on Google Maps &nearr;
+              </a>
+            </div>
+          </div>
+
+          <!-- Contact Card 2: Phone -->
+          <div class="contact-card">
+            <div class="contact-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+              </svg>
+            </div>
+            <h3>Direct Contact</h3>
+            <p class="contact-highlight">Direct Line (Sample):</p>
+            <p class="contact-text">
+              <a href="tel:+15552345678" class="contact-link">+1 (555) 234-5678</a>
+            </p>
+            <p class="contact-highlight" style="margin-top: 0.5rem;">WhatsApp Instant Chat:</p>
+            <p class="contact-text">
+              <a href="https://wa.me/919876543210" target="_blank" rel="noopener noreferrer" class="contact-link" style="color: #15803d; font-weight: 600;">
+                💬 +91 98765 43210 (Chat on WhatsApp)
+              </a>
+            </p>
+            <p class="contact-highlight">Email Inquiries:</p>
+            <p class="contact-text">
+              <a href="mailto:info@physiocare-sample.com" class="contact-link">info@physiocare-sample.com</a>
+            </p>
+          </div>
+
+          <!-- Contact Card 3: Working Hours -->
+          <div class="contact-card">
+            <div class="contact-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="10"></circle>
+                <polyline points="12 6 12 12 16 14"></polyline>
+              </svg>
+            </div>
+            <h3>Working Hours</h3>
+            <ul class="hours-list">
+              <li>
+                <span>Monday &ndash; Friday:</span>
+                <strong>8:00 AM &ndash; 7:00 PM</strong>
+              </li>
+              <li>
+                <span>Saturday:</span>
+                <strong>9:00 AM &ndash; 2:00 PM</strong>
+              </li>
+              <li>
+                <span>Sunday:</span>
+                <strong class="text-muted">Closed for Cleaning</strong>
+              </li>
+            </ul>
+            <span class="contact-subtext">Emergency triage on call 24/7</span>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+
+  <!-- ========================================================
+       7. AUTH MODAL (SIGN IN / REGISTER)
+       Accessible Modal Dialog for User Authentication
+       ======================================================== -->
+  <div class="modal-backdrop" id="auth-modal" style="display: none;" role="dialog" aria-modal="true" aria-labelledby="auth-modal-title">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3 id="auth-modal-title" class="modal-title">PhysioCare Portal</h3>
+        <button class="modal-close-btn" id="close-auth-modal-btn" aria-label="Close dialog">&times;</button>
+      </div>
+
+      <!-- Auth Tabs: Sign In / Create Account -->
+      <div class="modal-tabs">
+        <button class="tab-btn active" id="tab-signin-btn">Sign In</button>
+        <button class="tab-btn" id="tab-register-btn">Create Account</button>
+      </div>
+
+      <!-- Sign In Form -->
+      <form id="signin-form" class="auth-form">
+        <div class="form-group">
+          <label for="signin-email" class="form-label">Email Address</label>
+          <input type="email" id="signin-email" class="form-control" placeholder="your.email@example.com" required />
+        </div>
+        <div class="form-group">
+          <label for="signin-password" class="form-label">Password</label>
+          <input type="password" id="signin-password" class="form-control" placeholder="••••••••" required />
+        </div>
+        <div class="auth-error-alert" id="signin-error" style="display: none;"></div>
+        <button type="submit" id="signin-submit-btn" class="btn btn-primary btn-block">Sign In</button>
+      </form>
+
+      <!-- Register Form -->
+      <form id="register-form" class="auth-form" style="display: none;">
+        <div class="form-group">
+          <label for="register-name" class="form-label">Full Name</label>
+          <input type="text" id="register-name" class="form-control" placeholder="e.g. John Anderson" required />
+        </div>
+        <div class="form-group">
+          <label for="register-phone" class="form-label">Phone Number</label>
+          <input type="tel" id="register-phone" class="form-control" placeholder="e.g. 555-000-1234" required />
+        </div>
+        <div class="form-group">
+          <label for="register-email" class="form-label">Email Address</label>
+          <input type="email" id="register-email" class="form-control" placeholder="your.email@example.com" required />
+        </div>
+        <div class="form-group">
+          <label for="register-password" class="form-label">Password (Min 6 chars)</label>
+          <input type="password" id="register-password" class="form-control" placeholder="••••••••" minlength="6" required />
+        </div>
+        <div class="auth-error-alert" id="register-error" style="display: none;"></div>
+        <button type="submit" id="register-submit-btn" class="btn btn-primary btn-block">Create Patient Account</button>
+      </form>
+
+      <div class="modal-footer-note">
+        <p><small>Doctors & Staff: Use your clinic email to access the Doctor Portal.</small></p>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- ========================================================
+       8. DOCTOR PORTAL MODAL (CROSS-DEVICE REALTIME DASHBOARD)
+       ======================================================== -->
+  <div class="modal-backdrop" id="doctor-portal-modal" style="display: none;" role="dialog" aria-modal="true" aria-labelledby="doctor-portal-title">
+    <div class="modal-card modal-card-wide">
+      <div class="modal-header">
+        <div class="portal-header-left">
+          <h3 id="doctor-portal-title" class="modal-title">Doctor Portal &ndash; Live Bookings</h3>
+          <span class="live-realtime-badge">
+            <span class="pulse-dot"></span> Realtime Sync Active
+          </span>
+        </div>
+        <button class="modal-close-btn" id="close-doctor-portal-btn" aria-label="Close dialog">&times;</button>
+      </div>
+
+      <!-- Doctor Stats Summary -->
+      <div class="portal-metrics-bar">
+        <div class="metric-card">
+          <span class="metric-num" id="metric-total">0</span>
+          <span class="metric-lbl">Total Assigned</span>
+        </div>
+        <div class="metric-card">
+          <span class="metric-num text-warning" id="metric-pending">0</span>
+          <span class="metric-lbl">Pending Review</span>
+        </div>
+        <div class="metric-card">
+          <span class="metric-num text-success" id="metric-confirmed">0</span>
+          <span class="metric-lbl">Confirmed</span>
+        </div>
+        <div class="metric-card">
+          <span class="metric-num text-info" id="metric-completed">0</span>
+          <span class="metric-lbl">Completed</span>
+        </div>
+      </div>
+
+      <!-- Filter Controls & Action Bar -->
+      <div class="portal-controls-bar">
+        <div class="portal-filter-tabs">
+          <button class="filter-tab active" data-filter="all">All</button>
+          <button class="filter-tab" data-filter="pending">Pending</button>
+          <button class="filter-tab" data-filter="confirmed">Confirmed</button>
+          <button class="filter-tab" data-filter="completed">Completed</button>
+        </div>
+        <button class="btn btn-subtle" id="refresh-doctor-feed-btn" title="Refresh Feed">
+          🔄 Refresh Feed
+        </button>
+      </div>
+
+      <!-- Live Appointments List -->
+      <div class="doctor-appointments-scroll" id="doctor-appointments-container">
+        <div class="empty-state">
+          <p>No appointments found. When a patient books from their phone, it will appear here instantly!</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+
+  <!-- ========================================================
+       9. PATIENT "MY BOOKINGS" MODAL
+       ======================================================== -->
+  <div class="modal-backdrop" id="patient-bookings-modal" style="display: none;" role="dialog" aria-modal="true" aria-labelledby="patient-bookings-title">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3 id="patient-bookings-title" class="modal-title">My Bookings</h3>
+        <button class="modal-close-btn" id="close-patient-bookings-btn" aria-label="Close dialog">&times;</button>
+      </div>
+
+      <div class="patient-bookings-info">
+        <p>Your appointments are monitored in real time. If the doctor updates or confirms your slot, this list updates automatically.</p>
+      </div>
+
+      <div class="patient-bookings-list" id="patient-bookings-container">
+        <div class="empty-state">
+          <p>You have not booked any appointments yet.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- ========================================================
+       10. SETUP INSTRUCTIONS MODAL (FIREBASE SETUP GUIDE)
+       ======================================================== -->
+  <div class="modal-backdrop" id="setup-guide-modal" style="display: none;" role="dialog" aria-modal="true" aria-labelledby="setup-guide-title">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3 id="setup-guide-title" class="modal-title">Firebase Cloud Connection Guide</h3>
+        <button class="modal-close-btn" id="close-setup-guide-btn" aria-label="Close dialog">&times;</button>
+      </div>
+
+      <div class="setup-guide-content">
+        <ol class="setup-steps-list">
+          <li>
+            <strong>1. Open Your Firebase Console:</strong>
+            <p>Visit <a href="https://console.firebase.google.com" target="_blank" rel="noopener">console.firebase.google.com</a> and select or create your project.</p>
+          </li>
+          <li>
+            <strong>2. Add Web App Credentials to <code>firebase-config.js</code>:</strong>
+            <p>Go to <strong>Project Settings</strong> &rarr; <strong>General</strong> &rarr; <strong>Your apps</strong> &rarr; Web app (&lt;/&gt;). Copy the <code>firebaseConfig</code> values into <code>firebase-config.js</code>.</p>
+          </li>
+          <li>
+            <strong>3. Enable Services in Firebase Console:</strong>
+            <p>Enable <strong>Authentication</strong> (Email/Password), <strong>Cloud Firestore</strong>, and <strong>Firebase Storage</strong>.</p>
+          </li>
+          <li>
+            <strong>4. Deploy Security Rules:</strong>
+            <p>Deploy security rules from <code>firestore.rules</code> and <code>storage.rules</code> to secure appointments, doctor applications, and medical records.</p>
+          </li>
+        </ol>
+
+        <div class="quick-doctor-seed-box">
+          <h4>Administrator & Doctor Setup:</h4>
+          <p>Register as a doctor via <a href="doctor-dashboard.html"><code>doctor-dashboard.html</code></a>. Then review and approve applications via <a href="admin-dashboard.html"><code>admin-dashboard.html</code></a>.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- ========================================================
+       11. FOOTER
+       Accessible semantic footer with links and disclaimer
+       ======================================================== -->
+  <footer class="site-footer">
+    <div class="container footer-container">
+      
+      <div class="footer-brand">
+        <a href="#home" class="logo logo-light">
+          <span class="logo-icon" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+              <path d="M12 2v20M2 12h20"></path>
+            </svg>
+          </span>
+          <span class="logo-text">JPG Physiotherapy <span>Clinic</span></span>
+        </a>
+        <p class="footer-tagline">
+          Empowering healthier, pain-free movement through specialized physical therapy and personalized rehabilitation.
+        </p>
+      </div>
+
+      <div class="footer-nav">
+        <h4>Portals & Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About Doctor & Clinic</a></li>
+          <li><a href="#services">Clinical Services</a></li>
+          <li><a href="#appointment">Book Consultation</a></li>
+          <li><a href="#contact">Contact & Hours</a></li>
+          <li><a href="doctor-dashboard.html" style="color: #38bdf8; font-weight: 600;">🩺 Doctor Portal &nearr;</a></li>
+          <li><a href="admin-dashboard.html" style="color: #fbbf24; font-weight: 600;">🛡️ Admin Console &nearr;</a></li>
+        </ul>
+      </div>
+
+      
+    <div class="footer-bottom">
+      <div class="container bottom-container">
+        <p>&copy; 2026 JPG Physiotherapy Clinic Management System. Cross-device healthcare coordination.</p>
+        <a href="#home" class="back-to-top" aria-label="Back to top">
+          Back to top &uarr;
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Quick Contact Button -->
+  <a href="https://wa.me/919876543210" target="_blank" rel="noopener noreferrer" class="floating-whatsapp-btn" title="Chat with PhysioCare Clinic on WhatsApp" aria-label="WhatsApp Chat">
+    <svg viewBox="0 0 24 24">
+      <path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2m.01 1.67c2.2 0 4.26.86 5.82 2.42a8.225 8.225 0 0 1 2.41 5.83c0 4.54-3.7 8.24-8.24 8.24-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.196 8.196 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24m4.52 11.66c-.25-.13-1.47-.72-1.7-.81-.23-.08-.39-.13-.56.13-.17.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.13-1.06-.39-2.03-1.25-.75-.67-1.26-1.5-1.41-1.75-.15-.25-.02-.39.11-.51.11-.11.25-.29.38-.44.12-.14.17-.25.25-.42.08-.17.04-.31-.02-.44-.06-.13-.56-1.35-.77-1.85-.2-.49-.41-.42-.56-.43h-.48c-.17 0-.44.06-.67.31-.23.25-.88.86-.88 2.1 0 1.24.9 2.44 1.03 2.61.13.17 1.78 2.71 4.3 3.8 2.53 1.09 2.53.73 2.98.69.46-.04 1.47-.6 1.68-1.18.21-.58.21-1.08.15-1.18-.06-.11-.23-.17-.48-.29z"></path>
+    </svg>
+  </a>
+
+  <!-- Link external Vanilla JavaScript file at the end of the body -->
+  <!-- Firebase Compat SDK (same version on patient and doctor pages) -->
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-storage-compat.js"></script>
+  <script src="firebase-config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
